@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langchain
+google-cloud-aiplatform
+chromadb
+pypdf
+pydantic
